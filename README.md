@@ -64,29 +64,6 @@ How can hotel management leverage historical booking data to understand customer
 
 ---
 
-
-### Demand, Cancellations & Seasonality
-
-| Bookings by Hotel Type | Cancellation Rate by Hotel |
-| :---: | :---: |
-| ![Total Bookings by Hotel Type](chart_1_bookings_by_hotel.png) | ![Cancellation Rate by Hotel Type](chart_2_cancellation_by_hotel.png) |
-
-| Monthly Hotel Arrivals | Booking Lead Time Distribution |
-| :---: | :---: |
-| ![Monthly Hotel Arrivals](chart_3_monthly_arrivals.png) | ![Booking Lead Time Distribution](chart_4_lead_time_dist.png) |
-
-### Pricing, Market Segments & Lead-Time Risk
-
-| ADR by Hotel Type | Bookings by Market Segment |
-| :---: | :---: |
-| ![ADR by Hotel Type](chart_5_adr_by_hotel.png) | ![Bookings by Market Segment](chart_6_bookings_by_segment.png) |
-
-| Cancellation Rate by Lead-Time Band | Correlation Matrix of Numeric Variables |
-| :---: | :---: |
-| ![Cancellation Rate by Lead-Time Band](chart_7_cancellation_by_lead_band.png) | ![Correlation Matrix](chart_8_correlation_heatmap.png) |
-
----
-
 ## Key Analytical Insights
 
 * **Urban Demand vs. Higher Volatility:** City Hotel captures **61.1%** of total reservations and generates the highest revenue, but suffers a substantially higher cancellation rate (**30.10%**) than Resort Hotel (**23.49%**).
