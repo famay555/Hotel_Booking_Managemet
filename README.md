@@ -84,9 +84,12 @@ How can hotel management leverage historical booking data to understand customer
 
 ## Project Deliverables & Repository Files
 
-* [`cleaned_hotel_bookings.csv`](cleaned_hotel_bookings.csv) — Validated and feature-engineered dataset ready for reuse
-* [`Hotel_Booking_Excel_Dashboard.xlsx`](Hotel_Booking_Excel_Dashboard.xlsx) — Interactive Excel workbook featuring dynamic KPI cards, summary formula tables, and embedded charts
-* [`(https://github.com/famay555/Hotel_Booking_Managemet/blob/main/Hotel_Booking_Management_Analysis-Agbele_Mayowa.pptx)`](Hotel_Booking_Management_Analysis_Agbele_Mayowa.pptx) — 11-slide executive presentation report summarizing methodology, findings, charts, and recommendations
+- [`Hotel_Booking_Management.ipynb`](./Hotel_Booking_Management.ipynb) — Jupyter Notebook containing the Python data cleaning and exploratory analysis
+- [`cleaned_hotel_bookings.csv`](./cleaned_hotel_bookings.csv) — Validated and feature-engineered dataset ready for reuse
+- [`hotel_bookings.csv`](./hotel_bookings.csv) — Original raw booking dataset
+- [`Hotel_Booking_Management_Analysis-Agbele_Mayowa.pptx`](./Hotel_Booking_Management_Analysis-Agbele_Mayowa.pptx) — 11-slide executive presentation summarizing findings and recommendations
+- [`Bookings_by_hotel.png`](./Bookings_by_hotel.png) — Summary chart comparing booking volumes across properties
+
 
 ---
 
