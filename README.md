@@ -98,4 +98,4 @@ How can hotel management leverage historical booking data to understand customer
 * **Data Wrangling & Quality Auditing:** Duplicate detection, domain-driven null imputation, outlier handling, data type enforcement, and transparent row-count audit trails.
 * **Feature Engineering:** Translating raw operational logs into business metrics (`estimated_revenue`, `total_nights`, `is_family`, `lead_time_band`).
 * **Exploratory Data Analysis (EDA):** Multi-dimensional grouping, cross-tabulation, and statistical correlation analysis in Pandas.
-* **Data Storytelling & Executive Reporting:** Designing clear Matplotlib/Seaborn visualisations, formula-driven Excel dashboards, and structured PowerPoint decks tailored to stakeholder decision-making.
+* **Data Storytelling & Executive Reporting:** Designing clear Matplotlib/Seaborn visualisations,, and structured PowerPoint decks tailored to stakeholder decision-making.
